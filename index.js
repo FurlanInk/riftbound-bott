@@ -61,8 +61,7 @@ function removeUserCard(data, userId, collection, cardName) {
   return originalLength - data[collection].length;
 }
 
-client.once('ready', async () => {
-  console.log(`Bot online: ${client.user.tag}`);
+client.once('clientReady', async () => {  console.log(`Bot online: ${client.user.tag}`);
 
   const commands = [
     {
